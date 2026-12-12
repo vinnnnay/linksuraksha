@@ -1,0 +1,72 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "bank-frontend",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/bank/frontend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "bank-backend",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/bank/backend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "merchant",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/merchant"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "gateway-frontend",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/gateway/frontend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "gateway-backend",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/gateway/backend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "home",
+      "type": "shell",
+      "command": "npm install && npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/home"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run All Services",
+      "dependsOn": [
+        "home",
+        "bank-frontend",
+        "bank-backend",
+        "merchant",
+        "gateway-frontend",
+        "gateway-backend"
+      ],
+      "dependsOrder": "parallel",
+      "type": "shell"
+    }
+  ]
+}
